@@ -61,8 +61,12 @@ img{max-width:100%;display:block}
 /* первый экран: зал целиком */
 .hero{position:relative;min-height:70vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#28150b}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,15,12,.08),rgba(20,15,12,.35))}
-.hero-brand{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:18px;background:#28150b}
-.hero-brand svg{width:100%;height:100%;object-fit:contain;max-height:70vh}
+ .hero-brand{display:none!important}
+.hero{min-height:100svh;align-items:flex-end;background:#28150b}
+.hero .wrap{padding-block:120px 56px}
+.hero-in{display:grid!important}
+.hero .title{font-size:clamp(56px,10vw,150px)}
+@media(max-width:700px){.hero{min-height:100svh}}
 .hero .wrap{position:relative;z-index:1;width:100%;padding-block:0 32px}
 .hero-in{display:none!important}
 .hero .meta{margin-top:0!important}
@@ -341,7 +345,7 @@ window.SALON = {
   city: 'Уфа',
   address: 'Айская, 83',
   district: 'Советский район',
-  phone: '+7 917 442-10-00',
+  phone: '8 917 442-10-00',
   telegram: '',            // ник или номер в Telegram, когда салон подтвердит, например 'stil_on'
   endpoint: '',            // адрес воркера, который пересылает заявки в Telegram салона (см. ЗАЯВКИ-В-TELEGRAM.txt)
   hours: 'Каждый день 9:00–21:00',
@@ -353,7 +357,7 @@ window.SALON = {
   ratings: [['4,8', '59 оценок в 2ГИС', 'gis'], ['4,7', '26 оценок на Яндекс Картах', 'yandex']],
   // направления: у каждого свой мастер и свой прайс
   dirs: [
-    { id: 'men', title: 'Мужские стрижки', master: 'Раис', dat: 'Раису', gen: 'Раиса', role: 'мужской парикмахер-стилист', phone: '+79174421000', photo: IMG.rais,
+    { id: 'men', title: 'Мужские стрижки', master: 'Раис', dat: 'Раису', gen: 'Раиса', role: 'мужской парикмахер-стилист', phone: '89174421000', photo: IMG.rais,
       prices: [
         ['Стрижки'],
         ['Стрижка машинкой, фейд', 'плавный переход', '1 200 ₽'],
@@ -383,7 +387,7 @@ window.SALON = {
       ] },
     { id: 'hair', title: 'Женские стрижки и окрашивание', master: 'Оксана', dat: 'Оксане', gen: 'Оксаны', role: 'парикмахер-универсал, колорист', phone: '+79174421000', photo: IMG.oksana,
       prices: [['Женская стрижка', '', 'от 500 ₽'], ['Окрашивание', 'цена после консультации', 'по записи']] },
-    { id: 'nails', title: 'Маникюр и педикюр', master: 'Валентина', dat: 'Валентине', gen: 'Валентины', role: 'мастер маникюра и педикюра', phone: '+79874935702', photo: IMG.nails,
+    { id: 'nails', title: 'Маникюр и педикюр', master: 'Валентина', dat: 'Валентине', gen: 'Валентины', role: 'мастер маникюра и педикюра', phone: '89874935702', photo: IMG.nails,
       prices: [
         ['Маникюр'],
         ['Маникюр с покрытием гель-лаком', '', '1 800 ₽'],
@@ -397,7 +401,7 @@ window.SALON = {
         ['Дизайн: френч, градиент', 'к покрытию', '+400 ₽', 0],
         ['Снятие покрытия без маникюра', '', '400 ₽', 0]
       ] },
-    { id: 'lash', title: 'Ресницы', master: 'Дарья', dat: 'Дарье', gen: 'Дарьи', role: 'наращивание и ламинирование ресниц', phone: '+79997642923', photo: IMG.darya,
+    { id: 'lash', title: 'Ресницы', master: 'Дарья', dat: 'Дарье', gen: 'Дарьи', role: 'наращивание и ламинирование ресниц', phone: '89997642923', photo: IMG.darya,
       prices: [
         ['Наращивание'],
         ['Наращивание, классика', '', '1 800 ₽'],
@@ -424,19 +428,19 @@ window.SALON = {
 <header class="top" id="top"><div class="wrap">
   <a class="logo" href="#top" aria-label="Стиль Он" style="display:none"></a>
   <nav aria-label="Разделы"><a href="#services">Услуги и цены</a><a href="#salon">Салон</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
-  <a class="tel" style="display:block!important;visibility:visible!important;opacity:1;color:white;font-size:16px" href="tel:+79174421000">+7 917 442-10-00</a>
+  <a class="tel" style="display:none" href="tel:89174421000">8 917 442-10-00</a>
   <a class="btn" href="#book">Записаться</a>
 </div></header>
 
 <main>
 <section class="hero">
-  <div class="hero-brand" aria-label="Логотип Стиль Он"><svg viewBox="0 0 2048 682" role="img" aria-label="СТИЛЬ ОН"><rect width="2048" height="682" fill="#28150b"/><g stroke="#fff" fill="none" stroke-width="14" stroke-linecap="round"><circle cx="1130" cy="210" r="52"/><circle cx="1255" cy="210" r="52"/><path d="M1172 254L1193 294 1225 254 M1193 294L1193 505 M1020 274A160 160 0 0 0 958 340 M1400 274A160 160 0 0 1 1460 340 M970 440A220 220 0 0 0 1450 440"/></g><text x="390" y="420" fill="#fff" font-family="Arial,sans-serif" font-size="185" font-weight="300" letter-spacing="10">СТИЛЬ</text><text x="1520" y="420" fill="#fff" font-family="Arial,sans-serif" font-size="185" font-weight="300">ОН</text></svg></div>
+  <div class="hero-brand" aria-hidden="true"></div>
   <div class="wrap">
     <div class="hero-in">
-      <h1 class="title" hidden>Стиль Он</h1>
+      <h1 class="title"><span class="ln"><span>СТИЛЬ ОН</span></span></h1>
       <div class="fade">
         <p class="lede">Салон красоты на Айской. Мужские и женские стрижки, окрашивание, маникюр, педикюр и ресницы — у каждого направления свой мастер.</p>
-        <div class="acts"><a class="btn white" href="#book">Записаться онлайн</a><a class="btn ghost" href="tel:+79174421000">Позвонить</a></div>
+        <div class="acts"><a class="btn white" href="#book">Записаться онлайн</a></div>
       </div>
     </div>
     <div class="meta fade"><span><b>Айская, 83</b>, Советский район</span><span class="status" id="status"><i></i><span>9:00–21:00 без выходных</span></span><span><b>4,8</b> в 2ГИС</span><a class="crew" href="#services" id="crew" aria-label="Мастера салона"></a></div>
@@ -485,7 +489,7 @@ window.SALON = {
       <div id="tBody">
         <div class="who" id="tWho"></div>
         <dl id="tList"></dl>
-        <div class="send"><button type="submit" class="btn" id="tGo">Отправить заявку</button><a class="btn line" id="masterCall" href="tel:+79174421000" style="white-space:nowrap">Позвонить мастеру</a></div>
+        <div class="send"><button type="submit" class="btn" id="tGo">Отправить заявку</button><a class="btn line" id="masterCall" href="tel:89174421000" style="white-space:nowrap">Позвонить мастеру</a></div>
         <p class="note" id="tNote">Администратор перезвонит в рабочее время, с 9 до 21.</p>
       </div>
       <div id="tDone" hidden>
@@ -508,7 +512,7 @@ window.SALON = {
     </div>
     <dl>
       <div><dt>Часы работы</dt><dd>каждый день 9:00–21:00</dd></div>
-      <div><dt>Телефон</dt><dd><a href="tel:+79174421000">+7 917 442-10-00</a></dd></div>
+      <div><dt>Телефон</dt><dd><a href="tel:89174421000">8 917 442-10-00</a></dd></div>
     </dl>
   </div>
   <div class="pic"><img data-k="mirrors" alt="Круглые зеркала и кресла мастеров" loading="lazy" style="object-position:40% 50%"></div>
