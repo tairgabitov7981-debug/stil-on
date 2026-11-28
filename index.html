@@ -328,6 +328,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
   .title .ln > span{transform:none}
   .gal button.veil{clip-path:none}.master .ph img{transform:none;opacity:1}.status i{animation:none}
 }
+
+/* Final hero layout: clean solid brown, original text layout, no generated logo */
+.hero{min-height:100svh;background:#28150b;align-items:flex-end}
+.hero-brand{display:none!important}
+.hero-in{display:grid!important}
+.hero .title{display:block!important}
+.hero .wrap{padding-block:120px 56px}
+.hero .meta{margin-top:40px!important}
+@media(max-width:700px){.hero{min-height:100svh}.hero .wrap{padding-block:110px 30px}.hero-in{grid-template-columns:1fr!important}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BeautySalon","name":"Стиль Он","telephone":"+7 917 442-10-00",
@@ -385,7 +394,7 @@ window.SALON = {
         ['Мусс, гель или бальзам', 'за каждое средство', '150 ₽', 0],
         ['Фиксация лаком', '', '100 ₽', 0]
       ] },
-    { id: 'hair', title: 'Женские стрижки и окрашивание', master: 'Оксана', dat: 'Оксане', gen: 'Оксаны', role: 'парикмахер-универсал, колорист', phone: '+79174421000', photo: IMG.oksana,
+    { id: 'hair', title: 'Женские стрижки и окрашивание', master: 'Оксана', dat: 'Оксане', gen: 'Оксаны', role: 'парикмахер-универсал, колорист', phone: '89174421000', photo: IMG.oksana,
       prices: [['Женская стрижка', '', 'от 500 ₽'], ['Окрашивание', 'цена после консультации', 'по записи']] },
     { id: 'nails', title: 'Маникюр и педикюр', master: 'Валентина', dat: 'Валентине', gen: 'Валентины', role: 'мастер маникюра и педикюра', phone: '89874935702', photo: IMG.nails,
       prices: [
