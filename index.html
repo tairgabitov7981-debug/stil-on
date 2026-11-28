@@ -337,6 +337,43 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;
 .hero .wrap{padding-block:120px 56px}
 .hero .meta{margin-top:40px!important}
 @media(max-width:700px){.hero{min-height:100svh}.hero .wrap{padding-block:110px 30px}.hero-in{grid-template-columns:1fr!important}}
+
+/* Refined hero spacing and responsive navigation */
+.top .logo{display:block!important;visibility:visible!important}
+.top nav{display:flex}
+.hero{min-height:92svh;background:radial-gradient(ellipse at 18% 20%,#49301e 0%,#28150b 52%,#1d1009 100%)}
+.hero .wrap{padding-block:125px 42px}
+.hero-in{display:grid!important;grid-template-columns:minmax(0,1.35fr) minmax(280px,.8fr)!important;gap:clamp(28px,5vw,80px);align-items:center!important}
+.hero h1{font-size:clamp(68px,9vw,138px);max-width:9ch}
+.hero .lede{font-size:clamp(17px,1.6vw,21px)}
+.hero .acts .btn{min-width:190px}
+.hero .meta{margin-top:54px!important;padding-top:24px;gap:16px 30px}
+.hero .meta::before{content:"";display:block;width:100%;height:1px}
+.hero-brand{display:none!important}
+@media(max-width:1020px){
+ .top nav{display:flex;gap:18px}
+ .top .tel{display:none!important}
+ .hero-in{grid-template-columns:1fr!important;gap:24px!important}
+ .hero h1{max-width:none;font-size:clamp(62px,11vw,120px)}
+ .hero .fade{max-width:650px}
+}
+@media(max-width:700px){
+ .top{background:rgba(35,21,13,.95);backdrop-filter:blur(10px)}
+ .top .wrap{min-height:auto;padding-top:calc(10px + env(safe-area-inset-top,0px));padding-bottom:12px;display:flex;flex-wrap:wrap;gap:10px 12px}
+ .top .logo{display:none!important}
+ .top nav{display:flex!important;order:1;width:100%;flex-wrap:wrap;justify-content:center;gap:8px 12px;font-size:13px}
+ .top nav a{padding:6px 0}
+ .top .btn{order:2;margin:0 auto;min-height:38px;padding:0 20px;font-size:14px}
+ .hero{min-height:100svh}
+ .hero .wrap{padding-block:135px 28px}
+ .hero-in{gap:20px!important}
+ .hero h1{font-size:clamp(58px,15vw,86px);line-height:1.02;letter-spacing:-.04em}
+ .hero .lede{font-size:16px;line-height:1.55}
+ .hero .acts{margin-top:18px}
+ .hero .acts .btn{width:100%;min-height:48px}
+ .hero .meta{margin-top:28px!important;padding-top:18px;gap:12px 16px;font-size:13px}
+ .crew{flex-basis:100%}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BeautySalon","name":"Стиль Он","telephone":"+7 917 442-10-00",
