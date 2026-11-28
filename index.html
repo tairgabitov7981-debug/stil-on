@@ -548,7 +548,7 @@ window.SALON = {
         <div>
           ${d.prices.length ? `<table class="prices">${d.prices.map(p => p.length === 1 ? `<tr class="grp"><th colspan="2">${esc(p[0])}</th></tr>` : `<tr><td>${esc(p[0])}${p[1] ? `<small>${esc(p[1])}</small>` : ''}</td><td><span class="pp">${esc(p[2])}</span></td></tr>`).join('')}</table>`
             : `<p class="tbd">Прайс обновляется. Позвоните — администратор назовёт цену и подберёт время.</p>`}
-          <div class="go"><a class="btn" href="tel:${esc(d.phone || S.phone)}">Позвонить ${esc(d.master || "мастер")}</a><a class="btn line" target="_blank" rel="noopener" href="https://wa.me/${esc((d.phone || S.phone).replace(/\\D/g, ""))}">Написать в WhatsApp</a><a class="btn line" href="#book" data-pick="${d.id}">Онлайн-запись</a><p>Свяжитесь напрямую с мастером</p></div>
+          <div class="go"><a class="btn" href="tel:${esc(d.phone || S.phone)}">Позвонить ${esc(d.master || "мастер")}</a><a class="btn line" target="_blank" rel="noopener" href="https://wa.me/${esc((d.phone || S.phone).replace(/\D/g, ""))}">Написать в WhatsApp</a><a class="btn line" href="#book" data-pick="${d.id}">Онлайн-запись</a><p>Свяжитесь напрямую с мастером</p></div>
         </div>
       </div></div></div>
     </div>`).join('');
@@ -587,8 +587,8 @@ window.SALON = {
   }
   const when = () => { const p = PARTS.find(x => x[0] === part); return dayWord(day) + ', ' + dates[day].getDate() + ' ' + mo[dates[day].getMonth()] + ', ' + p[1]; };
   function ticket(){
-    $('masterCall').href = 'tel:' + (dir.phone || S.phone).replace(/\\D/g, ''); $('masterCall').textContent = 'Позвонить ' + (dir.master || 'мастеру');
-    $('masterMsg').href = 'https://wa.me/' + (dir.phone || S.phone).replace(/\\D/g, ''); $('masterMsg').textContent = 'Написать ' + (dir.master || 'мастеру');
+    $('masterCall').href = 'tel:' + (dir.phone || S.phone).replace(/\D/g, ''); $('masterCall').textContent = 'Позвонить ' + (dir.master || 'мастеру');
+    $('masterMsg').href = 'https://wa.me/' + (dir.phone || S.phone).replace(/\D/g, ''); $('masterMsg').textContent = 'Написать ' + (dir.master || 'мастеру');
     $('tWho').innerHTML = `<div class="av">${avatar(dir)}</div><div><b>${esc(dir.master || dir.title)}</b><span>${esc(dir.role)}</span></div>`;
     const price = (dir.prices.find(p => p[0] === svc) || [])[2];
     $('tList').innerHTML = [
