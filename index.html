@@ -350,7 +350,7 @@ window.SALON = {
   ratings: [['4,8', '59 оценок в 2ГИС', 'gis'], ['4,7', '26 оценок на Яндекс Картах', 'yandex']],
   // направления: у каждого свой мастер и свой прайс
   dirs: [
-    { id: 'men', title: 'Мужские стрижки', master: 'Раис', dat: 'Раису', gen: 'Раиса', role: 'мужской парикмахер-стилист', photo: IMG.rais,
+    { id: 'men', title: 'Мужские стрижки', master: 'Раис', dat: 'Раису', gen: 'Раиса', role: 'мужской парикмахер-стилист', phone: '+79174421000', photo: IMG.rais,
       prices: [
         ['Стрижки'],
         ['Стрижка машинкой, фейд', 'плавный переход', '1 200 ₽'],
@@ -378,9 +378,9 @@ window.SALON = {
         ['Мусс, гель или бальзам', 'за каждое средство', '150 ₽', 0],
         ['Фиксация лаком', '', '100 ₽', 0]
       ] },
-    { id: 'hair', title: 'Женские стрижки и окрашивание', master: 'Оксана', dat: 'Оксане', gen: 'Оксаны', role: 'парикмахер-универсал, колорист', photo: IMG.oksana,
+    { id: 'hair', title: 'Женские стрижки и окрашивание', master: 'Оксана', dat: 'Оксане', gen: 'Оксаны', role: 'парикмахер-универсал, колорист', phone: '+79174421000', photo: IMG.oksana,
       prices: [['Женская стрижка', '', 'от 500 ₽'], ['Окрашивание', 'цена после консультации', 'по записи']] },
-    { id: 'nails', title: 'Маникюр и педикюр', master: 'Валентина', dat: 'Валентине', gen: 'Валентины', role: 'мастер маникюра и педикюра', photo: IMG.nails,
+    { id: 'nails', title: 'Маникюр и педикюр', master: 'Валентина', dat: 'Валентине', gen: 'Валентины', role: 'мастер маникюра и педикюра', phone: '+79874935702', photo: IMG.nails,
       prices: [
         ['Маникюр'],
         ['Маникюр с покрытием гель-лаком', '', '1 800 ₽'],
@@ -394,7 +394,7 @@ window.SALON = {
         ['Дизайн: френч, градиент', 'к покрытию', '+400 ₽', 0],
         ['Снятие покрытия без маникюра', '', '400 ₽', 0]
       ] },
-    { id: 'lash', title: 'Ресницы', master: 'Дарья', dat: 'Дарье', gen: 'Дарьи', role: 'наращивание и ламинирование ресниц', photo: IMG.darya,
+    { id: 'lash', title: 'Ресницы', master: 'Дарья', dat: 'Дарье', gen: 'Дарьи', role: 'наращивание и ламинирование ресниц', phone: '+79997642923', photo: IMG.darya,
       prices: [
         ['Наращивание'],
         ['Наращивание, классика', '', '1 800 ₽'],
@@ -419,7 +419,7 @@ window.SALON = {
 </script>
 
 <header class="top" id="top"><div class="wrap">
-  <a class="logo" href="#">Стиль Он</a>
+  <a class="logo" href="#top" aria-label="Стиль Он"><svg viewBox="0 0 310 78" role="img" aria-label="Стиль Он"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><circle cx="128" cy="12" r="10"/><circle cx="158" cy="12" r="10"/><path d="M135 21L147 36 160 21 M147 36L147 66 M102 37A50 50 0 0 0 90 49 M194 37A50 50 0 0 1 205 49 M101 61A58 58 0 0 0 205 61"/></g><text x="0" y="59" font-family="Arial,sans-serif" font-size="39" font-weight="300" letter-spacing="2" fill="currentColor">СТИЛЬ</text><text x="216" y="59" font-family="Arial,sans-serif" font-size="39" font-weight="300" fill="currentColor">ОН</text></svg></a>
   <nav aria-label="Разделы"><a href="#services">Услуги и цены</a><a href="#salon">Салон</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
   <a class="tel" href="tel:+79174421000">+7 917 442-10-00</a>
   <a class="btn" href="#book">Записаться</a>
@@ -430,7 +430,7 @@ window.SALON = {
   <picture><source media="(max-width:700px)" data-k="hallm"><img data-k="hall" alt="Зал салона «Стиль Он»: кожаные кресла, круглые зеркала, стены из дуба" fetchpriority="high"></picture>
   <div class="wrap">
     <div class="hero-in">
-      <h1 class="title"><span class="ln"><span>Стиль</span></span> <span class="ln"><span>Он</span></span></h1>
+      <h1 class="title"><span class="ln"><span>СТИЛЬ ОН</span></span></h1>
       <div class="fade">
         <p class="lede">Салон красоты на Айской. Мужские и женские стрижки, окрашивание, маникюр, педикюр и ресницы — у каждого направления свой мастер.</p>
         <div class="acts"><a class="btn white" href="#book">Записаться онлайн</a><a class="btn ghost" href="tel:+79174421000">Позвонить</a></div>
@@ -482,7 +482,7 @@ window.SALON = {
       <div id="tBody">
         <div class="who" id="tWho"></div>
         <dl id="tList"></dl>
-        <div class="send"><button type="submit" class="btn" id="tGo">Отправить заявку</button><a class="btn line" href="tel:+79174421000" style="white-space:nowrap">Позвонить +7 917 442-10-00</a></div>
+        <div class="send"><button type="submit" class="btn" id="tGo">Отправить заявку</button><a class="btn line" id="masterCall" href="tel:+79174421000" style="white-space:nowrap">Позвонить мастеру</a><a class="btn line" id="masterMsg" target="_blank" rel="noopener" href="https://wa.me/79174421000" style="white-space:nowrap">Написать мастеру</a></div>
         <p class="note" id="tNote">Администратор перезвонит в рабочее время, с 9 до 21.</p>
       </div>
       <div id="tDone" hidden>
@@ -548,7 +548,7 @@ window.SALON = {
         <div>
           ${d.prices.length ? `<table class="prices">${d.prices.map(p => p.length === 1 ? `<tr class="grp"><th colspan="2">${esc(p[0])}</th></tr>` : `<tr><td>${esc(p[0])}${p[1] ? `<small>${esc(p[1])}</small>` : ''}</td><td><span class="pp">${esc(p[2])}</span></td></tr>`).join('')}</table>`
             : `<p class="tbd">Прайс обновляется. Позвоните — администратор назовёт цену и подберёт время.</p>`}
-          <div class="go"><a class="btn" href="#book" data-pick="${d.id}">Записаться${d.dat ? ' к ' + esc(d.dat) : ''}</a><p>Точную цену мастер подтвердит при записи</p></div>
+          <div class="go"><a class="btn" href="tel:${esc(d.phone || S.phone)}">Позвонить ${esc(d.master || "мастер")}</a><a class="btn line" target="_blank" rel="noopener" href="https://wa.me/${esc((d.phone || S.phone).replace(/\\D/g, ""))}">Написать в WhatsApp</a><a class="btn line" href="#book" data-pick="${d.id}">Онлайн-запись</a><p>Свяжитесь напрямую с мастером</p></div>
         </div>
       </div></div></div>
     </div>`).join('');
@@ -587,6 +587,8 @@ window.SALON = {
   }
   const when = () => { const p = PARTS.find(x => x[0] === part); return dayWord(day) + ', ' + dates[day].getDate() + ' ' + mo[dates[day].getMonth()] + ', ' + p[1]; };
   function ticket(){
+    $('masterCall').href = 'tel:' + (dir.phone || S.phone).replace(/\\D/g, ''); $('masterCall').textContent = 'Позвонить ' + (dir.master || 'мастеру');
+    $('masterMsg').href = 'https://wa.me/' + (dir.phone || S.phone).replace(/\\D/g, ''); $('masterMsg').textContent = 'Написать ' + (dir.master || 'мастеру');
     $('tWho').innerHTML = `<div class="av">${avatar(dir)}</div><div><b>${esc(dir.master || dir.title)}</b><span>${esc(dir.role)}</span></div>`;
     const price = (dir.prices.find(p => p[0] === svc) || [])[2];
     $('tList').innerHTML = [
